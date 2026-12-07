@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **AhmedMMahfouz/AhmedMMahfouz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -71,23 +70,9 @@ An ASP.NET Core MVC project.
 **Bachelor's Degree in Computer Engineering**  
 Faculty of Engineering, Mansoura University  
 Graduated: 2024
-
----
+Grade: Excellent with Honors
 
 ## 🤝 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/ahmed-mahfouz-4348b2341/)
 - [GitHub](https://github.com/AhmedMMahfouz)
-
----
-
-*Always learning, building, and improving.*
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
